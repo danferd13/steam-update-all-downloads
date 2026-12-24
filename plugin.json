@@ -1,0 +1,9 @@
+{
+    "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/system/plugin-schema.json",
+    "name": "update-all-downloads",
+    "common_name": "Update All Downloads",
+    "description": "Adds an Update All button to Steam's Downloads page to trigger all pending game updates at once.",
+    "version": "1.0.0",
+    "author": "Danferd13",
+    "useBackend": false
+}
