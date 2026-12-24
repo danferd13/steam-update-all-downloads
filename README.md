@@ -2,6 +2,8 @@
 
 A [Millennium](https://steambrew.app/) plugin that adds an **Update All** button to Steam's Downloads page, so you can start every pending update with one click instead of one game at a time.
 
+![The Update All button next to the Up Next heading, showing 5 waiting updates](docs/update-all-button.png)
+
 ## What it does
 
 - Shows the button next to the **Up Next** heading, with a count of waiting updates.
